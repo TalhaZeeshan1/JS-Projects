@@ -1,0 +1,64 @@
+document.write("Result:<br>");
+a=10;
+document.write(" The value of a is: " + a);
+document.write("<br>");
+document.write("................................................<br>");
+document.write(" The value of ++a is: " + ++a);
+document.write("<br>");
+document.write(" Now the value of a is: " + a);
+document.write("<br><br>");
+document.write(" The value of a++ is: " + a++);
+document.write("<br>");
+document.write(" Now the value of a is: " + a);
+document.write("<br><br>");
+document.write(" The value of --a is: " + --a);
+document.write("<br>");
+document.write(" Now the value of a is: " + a);
+document.write("<br><br>");
+document.write(" The value of a-- is: " + a--);
+document.write("<br>");
+document.write(" Now the value of a is: " + a); 
+document.write("<br>");
+
+var greet=prompt("Enter your name:");
+alert("Welcome " + greet + "!");
+var num=prompt("Enter a number to show its multiplication table:");
+if(num==""){
+    num=5;
+}
+var num2=1;
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++;
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++;
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++;
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++; 
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++; 
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++;
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++;
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++;
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+num2++;
+document.write(num+"x"+num2+"="+num*num2+"<br>");
+
+var sub1=prompt("Enter name of subject 1:");
+var sub2=prompt("Enter name of subject 2:");
+var sub3=prompt("Enter name of subject 3:");
+var totalMarks=100;
+var marks1=Number(prompt("Enter marks obtained in " + sub1 + ":"));
+var marks2=Number(prompt("Enter marks obtained in " + sub2 + ":"));
+var marks3=Number(prompt("Enter marks obtained in " + sub3 + ":"));
+var totalObtained=marks1+marks2+marks3;
+var percent=(totalObtained/(totalMarks*3))*100;
+
+document.write("Subject &nbsp;&nbsp; Total Marks &nbsp;&nbsp; Obtained Marks &nbsp;&nbsp; Percentage<br>");
+document.write(sub1 + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + totalMarks + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + marks1 + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + (marks1/totalMarks)*100 + "%<br>");
+document.write(sub2 + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + totalMarks + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + marks2 + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + (marks2/totalMarks)*100 + "%<br>");
+document.write(sub3 + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + totalMarks + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + marks3 + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + (marks3/totalMarks)*100 + "%<br>");
+document.write("&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + (totalMarks*3) + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + totalObtained + "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" + percent + "%<br>");
